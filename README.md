@@ -23,6 +23,10 @@ make sure every passage is reachable and nothing links into the dark.
 
 ## Try it
 
+[Open the released game file on GitHub](https://github.com/AthenaTheOwl/starforge-twine-demo/blob/main/build/index.html), then choose **Download raw file** in the file toolbar. Open the saved **index.html** in a browser. Select **Begin Act 1** to read from the prologue, or **Open Act 1 route map** to pick a chapter. The downloaded file contains the story and its reader.
+
+## Verify the route
+
 The release gate is the honest demo: it builds the page from source and walks a
 real browser through it. One command runs the whole thing.
 
@@ -56,7 +60,7 @@ regenerate from `../starforge-narrative-tools/prose/act1` before validation.
 
 ## How to play
 
-Open the live demo (or `build/index.html` locally) in any modern browser. The
+Open the downloaded game (or `build/index.html` locally) in any modern browser. The
 game is a single self-contained Twine/SugarCube HTML file: no server, no install.
 
 - click **Begin Act 1** to start the route, or **Open Act 1 route map** to jump
@@ -65,9 +69,9 @@ game is a single self-contained Twine/SugarCube HTML file: no server, no install
 - the left sidebar has **SAVES** (save/load slots, browser-local) and
   **RESTART**. The back/forward arrows step through visited passages.
 
-## Live demo
+## Hosting the browser edition
 
-Deployed as a Vercel static site. `vercel.json` sets the output directory to
+The Vercel configuration serves the same game. `vercel.json` sets the output directory to
 `build`, and the compiled `build/index.html` is committed, so no build step
 runs on Vercel.
 
