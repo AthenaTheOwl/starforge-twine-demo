@@ -1,4 +1,4 @@
-# Verification scope — October 18, 2026
+# Verification scope: October 18, 2026
 
 The source validators and Tweego build passed: 71 passages, 68 playable and
 reachable passages, no missing targets and no explicit dead-letter markers.

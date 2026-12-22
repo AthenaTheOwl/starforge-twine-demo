@@ -2,7 +2,7 @@
 
 Act 1 opens on a chapter called "Floors Not Thrones" and closes on one called
 "The Receipt." In between: a debt clock, an exit writ, a name given not owned.
-The whole route — 71 passages, prologue to receipt — compiles into one 1.6 MB HTML
+The whole route (71 passages, prologue to receipt) compiles into one 1.6 MB HTML
 file you can open with a double-click. No server, no install, no save file on
 anyone else's disk.
 
@@ -16,7 +16,7 @@ crew meal dynamics, a coffee ritual, asking for what you need), all reachable fr
 one route map.
 
 Twine is the fast path. It is the lightest of the four engine demos in the
-cluster — a single self-contained HTML file proves the prose works as something
+cluster: a single self-contained HTML file proves the prose works as something
 you click through, before anyone builds the visual novel, the Godot prototype, or
 the stat-forward ChoiceScript route. The generator owns the routing; the validators
 make sure every passage is reachable and nothing links into the dark.
@@ -51,7 +51,7 @@ release gate passed
 ```
 
 68 reachable out of 68, zero dead-letter hits. Every door in the route opens onto
-a room, and every room has a way out — which is more than the story's miners can
+a room, and every room has a way out, which is more than the story's miners can
 say. For a clean strict local proof run, use
 `python tools\check_release.py --clean --fail-on-generated`.
 In the local five-repo cluster, use
@@ -100,8 +100,8 @@ Open `http://localhost:8000/index.html`.
 
 What ships and what stays out:
 
-- `src/passages/` — Twee/SugarCube source, hand-owned CSS/JS alongside
-- `tools/generate_full_act1.py` — the source-to-route generator
+- `src/passages/`: Twee/SugarCube source, hand-owned CSS/JS alongside
+- `tools/generate_full_act1.py`: the source-to-route generator
 - the Python validators (twee shape, graph integrity, public scope) and the
   playtest/path audit
 - Playwright smoke tests, repo-brain and spec docs
@@ -111,12 +111,12 @@ unreleased later-act prose, and engine SDKs that have nothing to do with Twine.
 
 ## See also
 
-Part of the Starforge cluster — same Act 1 prose, four different playable shapes:
+Part of the Starforge cluster: same Act 1 prose, four different playable shapes:
 
-- [starforge-narrative-tools](https://github.com/AthenaTheOwl/starforge-narrative-tools) — the public Act 1 corpus this demo regenerates from, plus the conversion and validation tooling
-- [starforge-renpy-demo](https://github.com/AthenaTheOwl/starforge-renpy-demo) — the same Act 1 as a Ren'Py visual novel
-- [starforge-rpg-prototype](https://github.com/AthenaTheOwl/starforge-rpg-prototype) — the Godot RPG-systems take on the route
-- [starforge-choicescript-demo](https://github.com/AthenaTheOwl/starforge-choicescript-demo) — the full Act 1 as a stat-forward ChoiceScript route
+- [starforge-narrative-tools](https://github.com/AthenaTheOwl/starforge-narrative-tools): the public Act 1 corpus this demo regenerates from, plus the conversion and validation tooling
+- [starforge-renpy-demo](https://github.com/AthenaTheOwl/starforge-renpy-demo): the same Act 1 as a Ren'Py visual novel
+- [starforge-rpg-prototype](https://github.com/AthenaTheOwl/starforge-rpg-prototype): the Godot RPG-systems take on the route
+- [starforge-choicescript-demo](https://github.com/AthenaTheOwl/starforge-choicescript-demo): the full Act 1 as a stat-forward ChoiceScript route
 
 [Current verification scope](docs/verification-scope.md) records the October 18,
 2026 build and four browser smoke paths, plus `--browser-output` for keeping
